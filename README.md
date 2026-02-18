@@ -1,1 +1,1 @@
-# Budget-Planner-with-AI-assistant-
+# Budget-Planner-with-AI-assistant
