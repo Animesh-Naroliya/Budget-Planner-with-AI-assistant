@@ -2,6 +2,12 @@
 
 SpendSmart Pro is a high-performance, secure personal finance management dashboard with a built-in, context-aware AI Financial Advisor. It features advanced data analytics, budget tracking, a simulated tiered SaaS subscription model, and military-grade API key encryption.
 
+## 🏃‍♂️ How to Run the App (Quick Start)
+
+If you have already installed the dependencies and set up your `.env` file, you can start the application anytime by opening your terminal in the project folder and running:
+* bash
+   * ***streamlit run app.py***
+
 ## ✨ Key Features
 
 * **Secure Authentication:** User accounts secured with BCrypt password hashing and an interactive "Slide to Unlock" HCI mechanism.
