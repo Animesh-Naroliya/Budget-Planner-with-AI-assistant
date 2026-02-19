@@ -30,13 +30,12 @@ class LLM_Chatbot:
         user_name = user_data.get('name', 'User')
         gender = user_data.get('gender', 'Prefer not to say')
 
-        # Dynamically determine the correct title based on user's gender
         if gender == "Male":
             title = "Mr. "
         elif gender == "Female":
             title = "Ms. "
         else:
-            title = ""  # Default to no title if 'Other' or 'Prefer not to say'
+            title = ""
 
         addressed_name = f"{title}{user_name}"
 
