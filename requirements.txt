@@ -1,0 +1,7 @@
+streamlit
+pandas
+plotly
+langchain-groq
+langchain-community
+python-dotenv
+bcrypt
